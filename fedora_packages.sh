@@ -114,5 +114,11 @@ curl --proto '=https' --tlsv1.2 https://sh.rustup.rs -sSf | sh
 
 echo
 echo "========================================"
+echo " Installing Zed"
+echo "========================================"
+curl -f https://zed.dev/install.sh | sh
+
+echo
+echo "========================================"
 echo " Package setup complete"
 echo "========================================"
